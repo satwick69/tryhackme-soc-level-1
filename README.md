@@ -13,7 +13,7 @@ Each writeup contains my own explanations and practical observations. Flags and 
 | 1 | [Junior Security Analyst Intro](https://tryhackme.com/room/jrsecanalystintrouxo?pathCode=soclevel1) | [Notes](01-blue-team-introduction/01-junior-security-analyst-intro.md) | Notes added |
 | 2 | [SOC Role in Blue Team](https://tryhackme.com/room/socroleinblueteam?pathCode=soclevel1) | [Notes](01-blue-team-introduction/02-soc-role-in-blue-team.md) | Notes added |
 | 3 | [Humans as Attack Vectors](https://tryhackme.com/room/humansattackvectors?pathCode=soclevel1) | [Notes](01-blue-team-introduction/03-humans-as-attack-vectors.md) | Notes added |
-| 4 | [Systems as Attack Vectors](https://tryhackme.com/room/systemsattackvectors?pathCode=soclevel1) | [Notes](01-blue-team-introduction/04-systems-as-attack-vectors.md) | Notes pending |
+| 4 | [Systems as Attack Vectors](https://tryhackme.com/room/systemsattackvectors?pathCode=soclevel1) | [Notes](01-blue-team-introduction/04-systems-as-attack-vectors.md) | Notes added |
 
 ## Section 2: SOC Team Internals
 
