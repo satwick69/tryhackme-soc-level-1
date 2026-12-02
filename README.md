@@ -20,7 +20,7 @@ Each writeup contains my own explanations and practical observations. Flags and 
 | # | Room | Notes | Status |
 |---|---|---|---|
 | 1 | [SOC L1 Alert Triage](https://tryhackme.com/room/socl1alerttriage?pathCode=soclevel1) | [Notes](02-soc-team-internals/01-soc-l1-alert-triage.md) | Notes added |
-| 2 | [SOC L1 Alert Reporting](https://tryhackme.com/room/socl1alertreporting?pathCode=soclevel1) | [Notes](02-soc-team-internals/02-soc-l1-alert-reporting.md) | Notes pending |
+| 2 | [SOC L1 Alert Reporting](https://tryhackme.com/room/socl1alertreporting?pathCode=soclevel1) | [Notes](02-soc-team-internals/02-soc-l1-alert-reporting.md) | Notes added |
 | 3 | [SOC Workbooks and Lookups](https://tryhackme.com/room/socworkbookslookups?pathCode=soclevel1) | [Notes](02-soc-team-internals/03-soc-workbooks-and-lookups.md) | Notes pending |
 | 4 | [SOC Metrics and Objectives](https://tryhackme.com/room/socmetricsobjectives?pathCode=soclevel1) | [Notes](02-soc-team-internals/04-soc-metrics-and-objectives.md) | Notes pending |
 | 5 | [Introduction to Phishing (SOC Simulator)](https://tryhackme.com/soc-sim/scenarios?scenario=introduction-to-phishing) | [Notes](02-soc-team-internals/05-introduction-to-phishing.md) | Notes pending |
