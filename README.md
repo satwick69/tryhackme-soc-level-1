@@ -29,7 +29,7 @@ Each writeup contains my own explanations and practical observations. Flags and 
 
 | # | Room | Notes | Status |
 |---|---|---|---|
-| 1 | [Introduction to EDR](https://tryhackme.com/room/introductiontoedrs?pathCode=soclevel1) | [Notes](03-core-soc-solutions/01-introduction-to-edr.md) | Notes pending |
+| 1 | [Introduction to EDR](https://tryhackme.com/room/introductiontoedrs?pathCode=soclevel1) | [Notes](03-core-soc-solutions/01-introduction-to-edr.md) | Notes added |
 | 2 | [Introduction to SIEM](https://tryhackme.com/room/introtosiem?pathCode=soclevel1) | [Notes](03-core-soc-solutions/02-introduction-to-siem.md) | Notes pending |
 | 3 | [Splunk: The Basics](https://tryhackme.com/room/splunk101?pathCode=soclevel1) | [Notes](03-core-soc-solutions/03-splunk-the-basics.md) | Notes pending |
 | 4 | [Elastic Stack: The Basics](https://tryhackme.com/room/investigatingwithelk101?pathCode=soclevel1) | [Notes](03-core-soc-solutions/04-elastic-stack-the-basics.md) | Notes pending |
