@@ -32,7 +32,7 @@ Each writeup contains my own explanations and practical observations. Flags and 
 | 1 | [Introduction to EDR](https://tryhackme.com/room/introductiontoedrs?pathCode=soclevel1) | [Notes](03-core-soc-solutions/01-introduction-to-edr.md) | Notes added |
 | 2 | [Introduction to SIEM](https://tryhackme.com/room/introtosiem?pathCode=soclevel1) | [Notes](03-core-soc-solutions/02-introduction-to-siem.md) | Notes pending |
 | 3 | [Splunk: The Basics](https://tryhackme.com/room/splunk101?pathCode=soclevel1) | [Notes](03-core-soc-solutions/03-splunk-the-basics.md) | Notes pending |
-| 4 | [Elastic Stack: The Basics](https://tryhackme.com/room/investigatingwithelk101?pathCode=soclevel1) | [Notes](03-core-soc-solutions/04-elastic-stack-the-basics.md) | Notes pending |
+| 4 | [Elastic Stack: The Basics](https://tryhackme.com/room/investigatingwithelk101?pathCode=soclevel1) | [Notes](03-core-soc-solutions/04-elastic-stack-the-basics.md) | Notes added |
 | 5 | [Introduction to SOAR](https://tryhackme.com/room/soar?pathCode=soclevel1) | [Notes](03-core-soc-solutions/05-introduction-to-soar.md) | Notes pending |
 
 ## Section 4: Cyber Defence Frameworks
