@@ -39,7 +39,7 @@ Each writeup contains my own explanations and practical observations. Flags and 
 
 | # | Room | Notes | Status |
 |---|---|---|---|
-| 1 | [Pyramid Of Pain](https://tryhackme.com/room/pyramidofpainax?pathCode=soclevel1) | [Notes](04-cyber-defence-frameworks/01-pyramid-of-pain.md) | Notes pending |
+| 1 | [Pyramid Of Pain](https://tryhackme.com/room/pyramidofpainax?pathCode=soclevel1) | [Notes](04-cyber-defence-frameworks/01-pyramid-of-pain.md) | Notes added |
 | 2 | [Cyber Kill Chain](https://tryhackme.com/room/cyberkillchainzmt?pathCode=soclevel1) | [Notes](04-cyber-defence-frameworks/02-cyber-kill-chain.md) | Notes pending |
 | 3 | [Unified Kill Chain](https://tryhackme.com/room/unifiedkillchain?pathCode=soclevel1) | [Notes](04-cyber-defence-frameworks/03-unified-kill-chain.md) | Notes pending |
 | 4 | [MITRE](https://tryhackme.com/room/mitre?pathCode=soclevel1) | [Notes](04-cyber-defence-frameworks/04-mitre.md) | Notes pending |
